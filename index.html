@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUMINA | Premium Clothing</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Minimalist Navbar -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="nav-left">
+                <a href="#women" class="nav-link">Women</a>
+                <a href="#men" class="nav-link">Men</a>
+                <a href="#new" class="nav-link">New Arrivals</a>
+            </div>
+            
+            <a href="#" class="logo">LUMINA</a>
+            
+            <div class="nav-right">
+                <button class="icon-btn" aria-label="Search">Search</button>
+                <button class="icon-btn" aria-label="Account">Account</button>
+                <button class="icon-btn" aria-label="Cart">Cart (0)</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?q=80&w=2000&auto=format&fit=crop" alt="Fashion Model">
+        </div>
+        <div class="hero-content reveal">
+            <h1>The Fall Collection</h1>
+            <p>Redefining modern silhouettes with timeless elegance.</p>
+            <div class="hero-buttons">
+                <a href="#shop" class="btn btn-primary">Shop Women</a>
+                <a href="#shop" class="btn btn-secondary">Shop Men</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Categories Section -->
+    <section class="categories section-padding">
+        <div class="container">
+            <div class="categories-grid">
+                <div class="category-card reveal">
+                    <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=800&auto=format&fit=crop" alt="Dresses">
+                    <div class="category-info">
+                        <h3>Dresses</h3>
+                        <a href="#" class="link-hover">Discover</a>
+                    </div>
+                </div>
+                <div class="category-card reveal" style="transition-delay: 200ms;">
+                    <img src="https://images.unsplash.com/photo-1434389678369-182cb129a002?q=80&w=800&auto=format&fit=crop" alt="Outerwear">
+                    <div class="category-info">
+                        <h3>Outerwear</h3>
+                        <a href="#" class="link-hover">Discover</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section id="shop" class="products section-padding">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>New Arrivals</h2>
+                <a href="#" class="link-hover">View All</a>
+            </div>
+            
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <div class="product-card reveal">
+                    <div class="img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1539008835657-9e8e9680c956?q=80&w=600&auto=format&fit=crop" alt="Silk Blend Slip Dress">
+                        <div class="quick-add">
+                            <button>Quick Add</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h4>Silk Blend Slip Dress</h4>
+                        <span class="price">$195.00</span>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card reveal" style="transition-delay: 100ms;">
+                    <div class="img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?q=80&w=600&auto=format&fit=crop" alt="Tailored Wool Coat">
+                        <div class="quick-add">
+                            <button>Quick Add</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h4>Tailored Wool Coat</h4>
+                        <span class="price">$345.00</span>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card reveal" style="transition-delay: 200ms;">
+                    <div class="img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?q=80&w=600&auto=format&fit=crop" alt="Cashmere Turtleneck">
+                        <div class="quick-add">
+                            <button>Quick Add</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h4>Cashmere Turtleneck</h4>
+                        <span class="price">$165.00</span>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card reveal" style="transition-delay: 300ms;">
+                    <div class="img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1550614000-4b95d4662281?q=80&w=600&auto=format&fit=crop" alt="Pleated Wide-Leg Trousers">
+                        <div class="quick-add">
+                            <button>Quick Add</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h4>Pleated Wide Trousers</h4>
+                        <span class="price">$140.00</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Editorial Banner -->
+    <section class="editorial">
+        <div class="editorial-container reveal">
+            <div class="editorial-text">
+                <h2>Conscious Craftsmanship</h2>
+                <p>We believe in creating pieces that last. Our commitment to sustainable materials and ethical manufacturing ensures every garment is as kind to the earth as it is beautiful.</p>
+                <a href="#" class="btn btn-outline">Read Our Story</a>
+            </div>
+            <div class="editorial-image">
+                <img src="https://images.unsplash.com/photo-1485230895905-ef19c3ae74f4?q=80&w=1000&auto=format&fit=crop" alt="Editorial Fashion">
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="#" class="footer-logo">LUMINA</a>
+                    <p class="footer-desc">Redefining modern luxury through minimalist design and conscious creation.</p>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Shop</h4>
+                    <ul>
+                        <li><a href="#">New Arrivals</a></li>
+                        <li><a href="#">Women</a></li>
+                        <li><a href="#">Men</a></li>
+                        <li><a href="#">Accessories</a></li>
+                        <li><a href="#">Sale</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Assistance</h4>
+                    <ul>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Shipping & Returns</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col newsletter">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe to receive updates, access to exclusive deals, and more.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Enter your email address" required>
+                        <button type="submit">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-links-inline">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+                <p>&copy; 2026 Lumina. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
